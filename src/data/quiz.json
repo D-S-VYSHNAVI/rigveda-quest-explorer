@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "question": "Which deity is most prominently featured in Mandala 1 of the Rig Veda?",
+    "options": ["Indra", "Agni", "Soma", "Varuna"],
+    "correct": 1,
+    "explanation": "Agni, the fire god, is the central deity in most hymns of Mandala 1, being praised as the priest and messenger of the gods."
+  },
+  {
+    "id": 2,
+    "question": "What is Agni described as in the hymns?",
+    "options": ["King of gods", "High priest and minister of sacrifice", "Lord of waters", "Guardian of truth"],
+    "correct": 1,
+    "explanation": "Agni is consistently described as the high priest, minister of sacrifice, and invoker who brings the gods to the ritual."
+  },
+  {
+    "id": 3,
+    "question": "According to the hymns, what did Indra accomplish as a mighty warrior?",
+    "options": ["Created the sun", "Slew Vritra and freed the waters", "Built the cosmic order", "Discovered fire"],
+    "correct": 1,
+    "explanation": "Indra is celebrated for slaying Vritra (the serpent/demon) and freeing the Seven Rivers, a fundamental myth in Vedic literature."
+  },
+  {
+    "id": 4,
+    "question": "How is Soma described in Mandala 3?",
+    "options": ["A fierce warrior", "Sacred drink flowing with sweetness", "Mountain peak", "Solar deity"],
+    "correct": 1,
+    "explanation": "Soma is described as sweet, pressed out in streams, purified on filters, and bringing immortality and bliss."
+  },
+  {
+    "id": 5,
+    "question": "What imagery is used to describe Soma's flow?",
+    "options": ["Like lightning bolts", "Like coursers eager for the race", "Like mountain streams", "Like burning flames"],
+    "correct": 1,
+    "explanation": "The hymns compare Soma's flow to 'coursers eager for the race' and describe its streams as swift and powerful."
+  },
+  {
+    "id": 6,
+    "question": "According to the hymns, what does Agni bring to worshippers?",
+    "options": ["Only spiritual wisdom", "Wealth, welfare, and glory", "Victory in battle only", "Knowledge of the future"],
+    "correct": 1,
+    "explanation": "Agni is said to bring 'wealth and welfare which shall bring glory and high-born sons' to those who worship him."
+  },
+  {
+    "id": 7,
+    "question": "How are the Seven Rivers mentioned in relation to Indra?",
+    "options": ["He created them", "He freed them to flow", "He dried them up", "He named them"],
+    "correct": 1,
+    "explanation": "Indra 'freed the Seven Rivers so they flowed' after slaying Vritra who had encompassed the waters."
+  },
+  {
+    "id": 8,
+    "question": "What role do 'deft-handed men' play in Soma preparation?",
+    "options": ["They sing to Soma", "They cleanse and filter Soma", "They offer prayers", "They guard the ritual"],
+    "correct": 1,
+    "explanation": "The hymns mention 'deft-handed men, effecting ritual purging, have cleansed you well upon the fleecy filters.'"
+  }
+]
